@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Resume | Reywie U. Cajute</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .resume-page {
+      max-width: 850px;
+      margin: 35px auto;
+      padding: 25px;
+    }
+
+    .resume-paper {
+      background: #ffffff;
+      color: #172033;
+      padding: 35px;
+      border-radius: 8px;
+    }
+
+    .resume-paper h1 {
+      color: #063b70;
+      font-size: 2rem;
+      line-height: 1.2;
+    }
+
+    .resume-paper h2 {
+      color: #075ca5;
+      font-size: 1.05rem;
+      margin: 23px 0 8px;
+      padding-bottom: 5px;
+      border-bottom: 1px solid #cbd5e1;
+    }
+
+    .resume-paper p,
+    .resume-paper li {
+      color: #334155;
+      font-size: 0.9rem;
+      line-height: 1.6;
+    }
+
+    .resume-paper ul {
+      padding-left: 20px;
+    }
+
+    .resume-contact {
+      margin: 10px 0 20px;
+      overflow-wrap: anywhere;
+    }
+
+    .resume-actions {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .resume-back {
+      color: var(--cyan);
+      border: 1px solid var(--cyan);
+    }
+
+    @media (max-width: 600px) {
+      .resume-page {
+        margin: 12px auto;
+        padding: 12px;
+      }
+
+      .resume-paper {
+        padding: 22px 17px;
+      }
+
+      .resume-paper h1 {
+        font-size: 1.65rem;
+      }
+    }
+
+    @media print {
+      body {
+        background: white !important;
+      }
+
+      .resume-page {
+        max-width: none;
+        margin: 0;
+        padding: 0;
+      }
+
+      .resume-paper {
+        padding: 0;
+        border-radius: 0;
+      }
+
+      .resume-actions {
+        display: none !important;
+      }
+
+      .resume-paper h1 {
+        font-size: 24pt;
+      }
+
+      .resume-paper h2 {
+        break-after: avoid;
+      }
+
+      .resume-paper {
+        print-color-adjust: exact;
+        -webkit-print-color-adjust: exact;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <main class="resume-page">
+    <div class="resume-actions">
+      <button class="btn primary-btn" onclick="window.print()">Print / Save as PDF</button>
+      <a href="index.html" class="btn resume-back">Back to Portfolio</a>
+    </div>
+
+    <article class="resume-paper">
+      <h1>REYWIE U. CAJUTE</h1>
+      <p><strong>IT Student | Aspiring IT Professional</strong></p>
+
+      <div class="resume-contact">
+        <p>Email: rcajute@gmail.com</p>
+        <p>Facebook: Reywie U. Cajute</p>
+        <p>Location: Tubod, Lakewood, Zamboanga del Sur, Philippines</p>
+      </div>
+
+      <h2>CAREER OBJECTIVE</h2>
+      <p>
+        Motivated Information Technology student seeking an entry-level
+        opportunity to apply technical knowledge, develop practical skills,
+        and gain professional experience. Willing to learn, adapt to new
+        technologies, and contribute to a team.
+      </p>
+
+      <h2>EDUCATION</h2>
+      <p><strong>Opol Community College</strong></p>
+      <p>Bachelor of Science in Information Technology — Currently studying</p>
+      <br>
+      <p><strong>Molugan National High School</strong></p>
+      <p>Secondary Education</p>
+      <br>
+      <p><strong>Tubod Elementary School</strong></p>
+      <p>Elementary Education</p>
+
+      <h2>TECHNICAL SKILLS</h2>
+      <ul>
+        <li>Basic computer troubleshooting and IT support</li>
+        <li>HTML, CSS and JavaScript</li>
+        <li>Basic CCTV installation, monitoring and troubleshooting</li>
+        <li>Basic networking troubleshooting</li>
+        <li>Basic electrical wiring and installation knowledge</li>
+        <li>Basic electronics assembly, testing and repair</li>
+      </ul>
+
+      <h2>ACADEMIC AND PERSONAL PROJECTS</h2>
+      <ul>
+        <li>Student Attendance System</li>
+        <li>VoteLumina Student Council Election System</li>
+        <li>Personal IT Portfolio Website</li>
+        <li>CCTV Monitoring System Concept</li>
+      </ul>
+
+      <h2>WORK EXPERIENCE</h2>
+      <p>
+        Entry-level applicant. No formal work experience yet.
+        Willing to undergo training and learn new skills.
+      </p>
+
+      <h2>PERSONAL STRENGTHS</h2>
+      <ul>
+        <li>Willingness to learn</li>
+        <li>Problem-solving interest</li>
+        <li>Adaptability</li>
+        <li>Interest in technology and continuous improvement</li>
+      </ul>
+    </article>
+  </main>
+
+</body>
+</html>
